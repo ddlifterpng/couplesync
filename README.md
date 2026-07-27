@@ -1,0 +1,2 @@
+# couplesync
+only for us
